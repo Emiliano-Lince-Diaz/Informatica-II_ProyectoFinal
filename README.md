@@ -18,7 +18,6 @@ Proyecto desarrollado para la asignatura **Informática II**, con énfasis en **
 - [Características](#caracter%C3%ADsticas)
 - [Niveles](#niveles)
 - [Controles](#controles)
-- [Capturas](#capturas)
 - [Arquitectura](#arquitectura)
 - [Tecnologías](#tecnolog%C3%ADas)
 - [Requisitos](#requisitos)
@@ -51,7 +50,7 @@ El juego combina mecánicas de movimiento, salto, combate, plataformas y obstác
 
 
 - Interfaz gráfica desarrollada con **Qt**.
-- Motor de juego implementado en **C++17**.
+- Motor de juego implementado en **C++**.
 - Animaciones mediante sprites.
 - Sistema de vidas y salud.
 - Sistema de dificultad.
@@ -169,26 +168,6 @@ Incluye:
 Los controles pueden variar ligeramente según la versión o la configuración del ejecutable.
 
 
-## Capturas
-
-
-Agrega aquí las imágenes del menú principal, los personajes, las animaciones y los dos niveles:
-
-
-```markdown
-<p align="center">
-  <img src="capturas/menu_principal.png" width="700">
-</p>
-
-<p align="center">
-  <img src="capturas/nivel_1.png" width="700">
-</p>
-
-<p align="center">
-  <img src="capturas/nivel_2.png" width="700">
-</p>
-```
-
 
 
 ## Arquitectura
@@ -229,8 +208,8 @@ El proyecto está organizado siguiendo principios de Programación Orientada a O
 ## Tecnologías
 
 
-- C++17
-- Qt 6
+- C++
+- Qt 
 - Qt Creator
 - Qt Widgets
 - Qt Multimedia
@@ -249,8 +228,8 @@ Para ejecutar o modificar el proyecto se necesita:
 
 
 - Qt Creator
-- Qt 6
-- Compilador compatible con C++17
+- Qt 
+- Compilador compatible con C++
 - Kit de escritorio MinGW de Qt
 - Windows recomendado para ejecutar la distribución publicada
 
